@@ -1,0 +1,9 @@
+{
+  "profiles": {
+    "_20260205_bad_cron_expression": {
+      "commandName": "Project",
+      "commandLineArgs": "--port 7052",
+      "launchBrowser": false
+    }
+  }
+}
