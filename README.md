@@ -1,0 +1,1 @@
+Repro for timer trigger app with bad cron expresion with 5 segments instead of 6.
